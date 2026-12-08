@@ -1,0 +1,6 @@
+lead_id,full_name,email,phone,company
+1001,Laura Martinez,laura.martinez@northstar.io,+1 (305) 555-0142,Northstar Freight
+1002,David Kim,david.kim@invalid, +13055550199,Apex Logistics
+1003,Laura Duplicate,LAURA.MARTINEZ@northstar.io,+13055550142,Northstar Freight
+1004,Sofia Perez,sofia.perez@andesdev.co,+57 310 555 8899,Andes Dev
+1005,Mark Rivera,mark@rivera.us,305-555-0188,Rivera Supply
